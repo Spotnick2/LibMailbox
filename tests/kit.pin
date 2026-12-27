@@ -1,5 +1,5 @@
 # WowTestKit for these tests: the commit, and the client build to test against.
-# build: the newest the kit has data for (the workspace rule: test the newest build).
-sha=c99451a06cbed5107cba9aa3655fa8f54375d6c0
+# build: moves at an Interface bump, or when a test needs a newer build's data.
+sha=44042d5166f22e655da3b3b9005875e64150d313
 build=70888
 api=2
